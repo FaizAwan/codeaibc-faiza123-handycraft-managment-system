@@ -13,33 +13,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   let products = [];
 
-  // Category data with picsum.photos images (no backend needed)
-  const categories = [
-    { name: 'Handmade Jewelry', seed: 'jewelry', count: 12 },
-    { name: 'Embroidery', seed: 'embroidery', count: 8 },
-    { name: 'Crochet', seed: 'crochet', count: 15 },
-    { name: 'Handmade Clothing', seed: 'clothing', count: 10 },
-    { name: 'Traditional Crafts', seed: 'crafts', count: 20 },
-    { name: 'Home Decor', seed: 'home-decor', count: 14 },
-    { name: 'Handmade Bags', seed: 'bags', count: 9 },
-    { name: 'Handmade Gifts', seed: 'gifts', count: 11 },
-    { name: 'Pottery', seed: 'pottery', count: 7 },
-    { name: 'Painting', seed: 'painting', count: 6 }
-  ];
-
-  function renderCategories() {
-    $('categoryGrid').innerHTML = categories.map((c) => `
-      <article class="category-card">
-        <img class="category-img" src="https://picsum.photos/seed/${c.seed}/600/400" alt="${esc(c.name)}"
-             onerror="this.src='https://picsum.photos/seed/${c.seed}-fallback/600/400'; this.onerror=null;">
-        <div class="category-body">
-          <h3 class="category-name">${esc(c.name)}</h3>
-          <p class="category-count">${c.count} items</p>
-        </div>
-      </article>
-    `).join('');
-  }
-
   async function loadProducts() {
     try {
       products = (await API.get('/api/products')).filter((p) => p.is_active);
@@ -108,7 +81,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  renderCategories();
   loadProducts();
   loadWorkshops();
 });
