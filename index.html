@@ -66,10 +66,21 @@
     <p>&copy; <span id="year"></span> Hunar by Faiza. All rights reserved.</p>
   </footer>
 
+  <div class="modal hidden" id="modal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalTitle"></h3>
+        <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
   <div class="toast" id="toast"></div>
 
   <script src="js/api.js"></script>
   <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

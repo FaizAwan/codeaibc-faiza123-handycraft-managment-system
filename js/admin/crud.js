@@ -1,6 +1,7 @@
 // CRUD module set: categories, customers, suppliers, expenses, workshops, bookings, messages.
 // Each module is a small table with add / edit / delete. They share one generic factory.
 (function () {
+  // UI is loaded before this file (see admin.html), so UI.esc and UI.money are always available.
   const esc = UI.esc;
 
   // Generic factory for a simple resource
