@@ -1,0 +1,17 @@
+{
+  "name": "hunar-by-faiza",
+  "version": "1.0.0",
+  "description": "Hunar by Faiza - Home Craft Management System (HTML, CSS, JS + SQLite)",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "seed": "node server/seed.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^9.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Hunar by Faiza</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-body">
+
+  <!-- Login screen -->
+  <section id="loginView" class="login-view">
+    <form id="loginForm" class="card login-card">
+      <h1>Hunar Admin</h1>
+      <p class="muted">Sign in to manage your craft business</p>
+      <input type="text" name="username" placeholder="Username" value="admin" required>
+      <input type="password" name="password" placeholder="Password" value="admin123" required>
+      <button type="submit" class="btn btn-block">Login</button>
+      <p class="form-status" id="loginStatus"></p>
+      <a href="index.html" class="muted small">&larr; Back to store</a>
+    </form>
+  </section>
+
+  <!-- Dashboard layout -->
+  <div id="appView" class="admin-layout hidden">
+    <aside class="sidebar">
+      <div class="brand">Hunar <span>Admin</span></div>
+      <nav id="sideNav">
+        <a href="#dashboard" data-module="dashboard" class="active">Dashboard</a>
+        <a href="#products" data-module="products">Products</a>
+        <a href="#categories" data-module="categories">Categories</a>
+        <a href="#inventory" data-module="inventory">Inventory</a>
+        <a href="#orders" data-module="orders">Orders / POS</a>
+        <a href="#customers" data-module="customers">Customers</a>
+        <a href="#suppliers" data-module="suppliers">Suppliers</a>
+        <a href="#expenses" data-module="expenses">Expenses</a>
+        <a href="#workshops" data-module="workshops">Workshops</a>
+        <a href="#bookings" data-module="bookings">Bookings</a>
+        <a href="#messages" data-module="messages">Messages</a>
+        <a href="#reports" data-module="reports">Reports</a>
+      </nav>
+      <button class="btn btn-small btn-outline btn-block" id="logoutBtn">Logout</button>
+    </aside>
+
+    <main class="admin-main">
+      <header class="admin-header">
+        <h1 id="moduleTitle">Dashboard</h1>
+        <span class="muted" id="whoami"></span>
+      </header>
+      <div id="moduleContent"></div>
+    </main>
+  </div>
+
+  <div class="modal hidden" id="modal">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modalTitle"></h3>
+        <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+      </div>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/admin/dashboard.js"></script>
+  <script src="js/admin/products.js"></script>
+  <script src="js/admin/inventory.js"></script>
+  <script src="js/admin/orders.js"></script>
+  <script src="js/admin/crud.js"></script>
+  <script src="js/admin/reports.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

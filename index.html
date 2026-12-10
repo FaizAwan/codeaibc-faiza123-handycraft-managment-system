@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hunar by Faiza - Handmade Home Crafts</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">Hunar <span>by Faiza</span></a>
+      <nav class="main-nav" id="mainNav">
+        <a href="#shop">Shop</a>
+        <a href="#workshops">Workshops</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="admin.html" class="btn btn-small">Admin</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1>Handmade with love, crafted for your home</h1>
+      <p>Jewelry, macrame, crochet and resin art made by hand in small batches.</p>
+      <a href="#shop" class="btn">Shop Now</a>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="shop" class="section">
+      <h2>Our Products</h2>
+      <div class="filter-bar">
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="">All categories</option>
+        </select>
+      </div>
+      <div id="productGrid" class="grid"></div>
+    </section>
+
+    <section id="workshops" class="section">
+      <h2>Upcoming Workshops</h2>
+      <div id="workshopList" class="grid"></div>
+    </section>
+
+    <section id="about" class="section about">
+      <h2>About Faiza</h2>
+      <p>Hunar means "skill" in Urdu. Every piece here is designed and made by Faiza and her small team of artisans, using sustainable materials and a lot of patience.</p>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact Us</h2>
+      <form id="contactForm" class="card form">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="Your email">
+        <textarea name="message" placeholder="Your message" rows="4" required></textarea>
+        <button type="submit" class="btn">Send Message</button>
+        <p class="form-status" id="contactStatus"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Hunar by Faiza. All rights reserved.</p>
+  </footer>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="js/api.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
